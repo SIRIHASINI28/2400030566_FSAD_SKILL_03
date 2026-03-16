@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hibernate-configuration>
+
+    <session-factory>
+
+        <!-- Database Driver -->
+        <property name="hibernate.connection.driver_class">
+            org.postgresql.Driver
+        </property>
+
+        <!-- Database URL -->
+        <property name="hibernate.connection.url">
+            jdbc:postgresql://localhost:5432/productdb
+        </property>
+
+        <!-- Database Username -->
+        <property name="hibernate.connection.username">
+            postgres
+        </property>
+
+        <!-- Database Password -->
+        <property name="hibernate.connection.password">
+            1234
+        </property>
+
+        <!-- Hibernate Dialect -->
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.PostgreSQLDialect
+        </property>
+
+        <!-- Show SQL in console -->
+        <property name="hibernate.show_sql">true</property>
+
+        <!-- Entity Mapping -->
+        <mapping class="com.example.entity.Product"/>
+
+    </session-factory>
+
+</hibernate-configuration>
